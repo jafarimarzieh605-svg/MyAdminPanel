@@ -1,0 +1,193 @@
+.sidebar {
+  width: 310px;
+
+  min-height: 100vh;
+
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #f7fbff 100%
+  );
+
+  border-left: 1px solid #edf1f7;
+
+  padding: 28px 22px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: space-between;
+
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.04);
+}
+
+.topSection {
+  display: flex;
+
+  align-items: center;
+
+  gap: 16px;
+
+  margin-bottom: 55px;
+}
+
+.logo {
+  width: 78px;
+
+  height: 78px;
+
+  border-radius: 24px;
+
+  background: linear-gradient(
+    135deg,
+    #55a3f0,
+    #6bb4ff
+  );
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  color: white;
+
+  box-shadow: 0 14px 30px rgba(85, 163, 240, 0.35);
+}
+
+.topSection h2 {
+  font-size: 24px;
+
+  font-weight: 700;
+
+  color: #1f2937;
+
+  margin-bottom: 6px;
+}
+
+.topSection p {
+  font-size: 14px;
+
+  color: #8b98a9;
+}
+
+.menu {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 14px;
+}
+
+.menu button {
+  width: 100%;
+
+  height: 58px;
+
+  border: none;
+
+  border-radius: 18px;
+
+  background: transparent;
+
+  color: #5b6472;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 0 20px;
+
+  cursor: pointer;
+
+  transition: 0.25s;
+}
+
+.menu button span {
+  font-size: 20px;
+}
+
+.menu button:hover {
+  background: #eef6ff;
+
+  color: #55a3f0;
+
+  transform: translateX(-4px);
+}
+
+.active {
+  background: linear-gradient(
+    135deg,
+    #55a3f0,
+    #74bbff
+  ) !important;
+
+  color: white !important;
+
+  box-shadow: 0 12px 25px rgba(85, 163, 240, 0.3);
+}
+
+.bottomCard {
+  background: linear-gradient(
+    135deg,
+    #55a3f0,
+    #74bbff
+  );
+
+  border-radius: 24px;
+
+  padding: 24px 20px;
+
+  color: white;
+
+  box-shadow: 0 15px 30px rgba(85, 163, 240, 0.3);
+}
+
+.bottomCard h3 {
+  font-size: 18px;
+
+  margin-bottom: 12px;
+}
+
+.bottomCard p {
+  font-size: 14px;
+
+  line-height: 28px;
+
+  opacity: 0.95;
+
+  margin-bottom: 22px;
+}
+
+.bottomCard button {
+  width: 100%;
+
+  height: 50px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  background: white;
+
+  color: #55a3f0;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.bottomCard button:hover {
+  transform: translateY(-2px);
+}

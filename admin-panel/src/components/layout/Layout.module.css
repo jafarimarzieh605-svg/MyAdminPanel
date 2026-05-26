@@ -1,0 +1,15 @@
+.container {
+  display: flex;
+
+  min-height: 100vh;
+
+  background: #f7f8f8;
+
+  direction: rtl;
+}
+
+.content {
+  flex: 1;
+
+  padding: 30px;
+}

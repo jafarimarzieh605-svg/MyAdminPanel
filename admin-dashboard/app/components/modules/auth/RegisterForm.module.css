@@ -1,0 +1,151 @@
+.container {
+  width: 100%;
+
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: linear-gradient(
+    135deg,
+    #f4f8ff,
+    #eef5ff
+  );
+
+  direction: rtl;
+}
+
+.card {
+  width: 470px;
+
+  background: rgba(255, 255, 255, 0.95);
+
+  backdrop-filter: blur(10px);
+
+  border: 1px solid #edf1f7;
+
+  border-radius: 40px;
+
+  padding: 50px 34px;
+
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.05);
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+}
+
+.logo {
+  width: 88px;
+
+  height: 88px;
+
+  border-radius: 28px;
+
+  background: linear-gradient(
+    135deg,
+    #55a3f0,
+    #74bbff
+  );
+
+  box-shadow: 0 15px 30px rgba(85, 163, 240, 0.35);
+
+  margin-bottom: 28px;
+}
+
+.title {
+  font-size: 28px;
+
+  font-weight: 700;
+
+  color: #1f2937;
+
+  margin-bottom: 45px;
+}
+
+.form {
+  width: 100%;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+.form input {
+  width: 100%;
+
+  height: 58px;
+
+  border: 1px solid #edf1f7;
+
+  border-radius: 18px;
+
+  background: #f9fbff;
+
+  padding: 0 18px;
+
+  font-size: 15px;
+
+  outline: none;
+
+  transition: 0.2s;
+}
+
+.form input:focus {
+  border-color: #55a3f0;
+
+  box-shadow: 0 0 0 4px rgba(85, 163, 240, 0.1);
+}
+
+.form button {
+  width: 100%;
+
+  height: 58px;
+
+  border: none;
+
+  border-radius: 18px;
+
+  background: linear-gradient(
+    135deg,
+    #55a3f0,
+    #74bbff
+  );
+
+  color: white;
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  margin-top: 10px;
+
+  box-shadow: 0 12px 25px rgba(85, 163, 240, 0.3);
+
+  transition: 0.2s;
+}
+
+.form button:hover {
+  transform: translateY(-2px);
+}
+
+.loginText {
+  margin-top: 26px;
+
+  color: #55a3f0;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
